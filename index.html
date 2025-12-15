@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Dra. Sandra Velasco Cervantes — Psicoterapia, Tanatología, Docencia y Cursos</title>
+  <meta name="description" content="Dra. Sandra Velasco Cervantes. Psicóloga, psicoterapeuta y tanatóloga. Atención clínica presencial y en línea. Cursos y talleres: bienestar emocional, mindfulness, logoterapia, sexualidad y psicofisiología de la agresión. Docencia en licenciatura, maestría y doctorado." />
+  <meta name="keywords" content="psicoterapia, tanatología, duelo, ansiedad, depresión, mindfulness, logoterapia, sexualidad humana, agresión, docencia, tesis, investigación, psicología" />
+  <meta name="author" content="Dra. Sandra Velasco Cervantes" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dra. Sandra Velasco Cervantes — Psicoterapia, Tanatología, Docencia y Cursos" />
+  <meta property="og:description" content="Atención clínica presencial y en línea. Cursos y talleres. Docencia y formación universitaria." />
+  <meta property="og:locale" content="es_MX" />
+
+  <style>
+    :root{
+      --bg: #0b1220;
+      --card: rgba(255,255,255,.06);
+      --card2: rgba(255,255,255,.09);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.72);
+      --line: rgba(255,255,255,.12);
+      --accent: #79d2b5;
+      --accent2:#b3e5ff;
+      --shadow: 0 20px 60px rgba(0,0,0,.35);
+      --radius: 22px;
+      --max: 1120px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: radial-gradient(1200px 900px at 10% 10%, rgba(121,210,181,.18), transparent 55%),
+                  radial-gradient(900px 800px at 90% 20%, rgba(179,229,255,.16), transparent 55%),
+                  radial-gradient(900px 800px at 50% 90%, rgba(121,210,181,.10), transparent 55%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a{color:inherit; text-decoration:none}
+    .container{max-width:var(--max); margin:0 auto; padding:0 20px}
+    .nav{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(11,18,32,.55);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner{
+      display:flex; align-items:center; justify-content:space-between;
+      padding: 14px 0;
+      gap:14px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px;
+      font-weight:700; letter-spacing:.2px;
+    }
+    .dot{
+      width:12px; height:12px; border-radius:999px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 0 0 4px rgba(121,210,181,.18);
+    }
+    .links{display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-end}
+    .links a{
+      font-size:14px; color:var(--muted);
+      padding:8px 10px; border-radius:12px;
+      border:1px solid transparent;
+    }
+    .links a:hover{
+      color:var(--text);
+      border-color: var(--line);
+      background: rgba(255,255,255,.04);
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px; padding:12px 16px;
+      border-radius: 14px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.06);
+      color:var(--text);
+      box-shadow: none;
+      transition: transform .12s ease, background .12s ease;
+      font-weight:600;
+    }
+    .btn:hover{transform: translateY(-1px); background: rgba(255,255,255,.09)}
+    .btn.primary{
+      border-color: rgba(121,210,181,.45);
+      background: linear-gradient(135deg, rgba(121,210,181,.22), rgba(179,229,255,.12));
+    }
+    .hero{
+      padding: 52px 0 26px;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:22px;
+      align-items:stretch;
+    }
+    .card{
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .hero-main{padding:28px}
+    .kicker{
+      display:inline-flex; gap:10px; align-items:center;
+      font-size:13px; color:var(--muted);
+      border:1px solid var(--line);
+      padding:8px 12px; border-radius:999px;
+      background: rgba(255,255,255,.04);
+    }
+    h1{
+      margin:14px 0 10px;
+      font-size: clamp(30px, 4vw, 48px);
+      line-height: 1.12;
+      letter-spacing: -0.6px;
+    }
+    .subtitle{color:var(--muted); font-size:16px; margin:0 0 18px}
+    .badge-row{display:flex; flex-wrap:wrap; gap:10px; margin: 14px 0 22px}
+    .badge{
+      font-size:13px; color:rgba(255,255,255,.82);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      padding:8px 10px; border-radius:999px;
+    }
+    .hero-actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:18px}
+    .side{
+      padding:22px;
+      display:flex; flex-direction:column; justify-content:space-between;
+    }
+    .quote{
+      font-size:18px; line-height:1.5;
+      margin:0 0 10px;
+    }
+    .quote small{display:block; color:var(--muted); margin-top:10px}
+    .mini{
+      display:grid; grid-template-columns: 1fr 1fr;
+      gap:12px; margin-top:14px;
+    }
+    .mini .item{
+      padding:14px;
+      border-radius:18px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+    }
+    .mini .item b{display:block; font-size:14px}
+    .mini .item span{color:var(--muted); font-size:13px}
+    section{padding: 28px 0}
+    .section-title{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:16px;
+      margin-bottom:14px;
+    }
+    .section-title h2{margin:0; font-size:22px; letter-spacing:-.2px}
+    .section-title p{margin:0; color:var(--muted); font-size:14px; max-width:560px}
+    .grid-3{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    .grid-2{
+      display:grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap:14px;
+    }
+    .box{
+      padding:18px;
+      border-radius: var(--radius);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.05);
+    }
+    .box h3{margin:0 0 8px; font-size:16px}
+    .box p{margin:0; color:var(--muted); font-size:14px}
+    ul.clean{margin:10px 0 0; padding-left:18px; color:var(--muted)}
+    ul.clean li{margin:6px 0}
+    .split{
+      display:grid; grid-template-columns: 1fr 1fr; gap:14px;
+      align-items:stretch;
+    }
+    .callout{
+      padding:20px;
+      border-radius: var(--radius);
+      border:1px solid rgba(121,210,181,.35);
+      background: linear-gradient(135deg, rgba(121,210,181,.18), rgba(179,229,255,.10));
+    }
+    .callout h3{margin:0 0 10px}
+    .callout p{margin:0; color:var(--muted)}
+    .form{
+      display:grid; gap:12px;
+    }
+    label{font-size:13px; color:var(--muted)}
+    input, textarea{
+      width:100%;
+      padding:12px 12px;
+      border-radius: 14px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color:var(--text);
+      outline:none;
+    }
+    textarea{min-height:120px; resize:vertical}
+    .footer{
+      padding: 26px 0 46px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .whatsapp{
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 60;
+      padding: 12px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(121,210,181,.45);
+      background: linear-gradient(135deg, rgba(121,210,181,.22), rgba(179,229,255,.12));
+      box-shadow: var(--shadow);
+      font-weight:700;
+    }
+    .notice{font-size:12px; color:var(--muted); margin-top:10px}
+    @media (max-width: 980px){
+      .hero-grid{grid-template-columns: 1fr}
+      .grid-3{grid-template-columns: 1fr}
+      .grid-2{grid-template-columns: 1fr}
+      .split{grid-template-columns: 1fr}
+      .links{display:none}
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <div class="brand">
+          <span class="dot"></span>
+          <span>Dra. Sandra Velasco Cervantes</span>
+        </div>
+        <nav class="links" aria-label="Navegación">
+          <a href="#sobre-mi">Sobre mí</a>
+          <a href="#clinica">Clínica</a>
+          <a href="#enfoques">Enfoques</a>
+          <a href="#cursos">Cursos</a>
+          <a href="#docencia">Docencia</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <a class="btn primary" href="#contacto">Agendar / Contactar</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="card hero-main">
+          <div class="kicker">Ciencia · Humanidad · Compromiso ético</div>
+          <h1>Psicoterapia, Tanatología, Docencia y Formación</h1>
+          <p class="subtitle">
+            Acompaño procesos de duelo, ansiedad, depresión y crisis vitales, integrando enfoques psicoterapéuticos contemporáneos.
+            También imparto cursos y talleres en bienestar emocional, mindfulness, logoterapia, sexualidad y psicofisiología de la agresión.
+          </p>
+
+          <div class="badge-row">
+            <span class="badge">Atención presencial y en línea</span>
+            <span class="badge">Experta en enfoques psicoterapéuticos</span>
+            <span class="badge">Formación universitaria (Lic·Mtro·Dr)</span>
+          </div>
+
+          <div class="hero-actions">
+            <!-- Cambia el número y el texto -->
+            <a class="btn primary" href="https://wa.me/52XXXXXXXXXX?text=Hola%20Dra.%20Sandra%20Velasco,%20me%20gustaría%20solicitar%20información%20para%20agendar%20una%20cita." target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn" href="#clinica">Ver atención clínica</a>
+            <a class="btn" href="#cursos">Ver cursos y talleres</a>
+          </div>
+
+          <p class="notice">*Este sitio no sustituye atención de urgencia. Si estás en riesgo inmediato, busca ayuda local de emergencia.</p>
+        </div>
+
+        <aside class="card side">
+          <div>
+            <p class="quote">
+              “Cada historia merece un acompañamiento respetuoso, sin juicios y con profundidad humana.”
+              <small>— Filosofía de trabajo</small>
+            </p>
+          </div>
+          <div class="mini">
+            <div class="item">
+              <b>Enfoques</b>
+              <span>ACT, Logoterapia, TCC, Psicodinámico, Humanista–Existencial</span>
+            </div>
+            <div class="item">
+              <b>Especialidades</b>
+              <span>Duelo · Depresión · Ansiedad · Crisis · Regulación emocional</span>
+            </div>
+            <div class="item">
+              <b>Cursos</b>
+              <span>Mindfulness · Sexualidad · Agresión · Bienestar emocional</span>
+            </div>
+            <div class="item">
+              <b>Docencia</b>
+              <span>Licenciatura · Maestría · Doctorado</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- SOBRE MI -->
+  <section id="sobre-mi">
+    <div class="container">
+      <div class="section-title">
+        <h2>Sobre mí</h2>
+        <p>Psicóloga, psicoterapeuta y tanatóloga con trayectoria clínica y académica, integrando ciencia y humanidad.</p>
+      </div>
+
+      <div class="split">
+        <div class="box">
+          <h3>Perfil profesional</h3>
+          <p>
+            Doctora en psicología con experiencia en clínica, docencia de posgrado y acompañamiento en investigación.
+            Mi trabajo se enfoca en aliviar el sufrimiento emocional y fortalecer recursos internos para vivir con mayor claridad,
+            sentido y bienestar.
+          </p>
+          <ul class="clean">
+            <li>Atención psicoterapéutica y tanatológica</li>
+            <li>Formación universitaria y acompañamiento académico</li>
+            <li>Diseño de cursos y talleres en salud mental</li>
+          </ul>
+        </div>
+
+        <div class="callout">
+          <h3>Mi enfoque</h3>
+          <p>
+            Integro enfoques psicoterapéuticos según la necesidad de cada persona, priorizando:
+            escucha profunda, vínculo terapéutico, ética profesional y herramientas prácticas para el día a día.
+          </p>
+          <div class="badge-row" style="margin-top:14px">
+            <span class="badge">Intervención basada en evidencia</span>
+            <span class="badge">Trabajo personalizado</span>
+            <span class="badge">Perspectiva humana</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLÍNICA -->
+  <section id="clinica">
+    <div class="container">
+      <div class="section-title">
+        <h2>Atención clínica</h2>
+        <p>Acompañamiento profesional para atravesar pérdidas, crisis emocionales y procesos de cambio.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="box">
+          <h3>Duelo y pérdidas</h3>
+          <p>Procesos de elaboración del duelo, pérdidas significativas, cierres de ciclo y reconstrucción del sentido.</p>
+        </div>
+        <div class="box">
+          <h3>Ansiedad y depresión</h3>
+          <p>Evaluación y acompañamiento para disminuir síntomas, fortalecer recursos y recuperar estabilidad emocional.</p>
+        </div>
+        <div class="box">
+          <h3>Crisis vitales</h3>
+          <p>Momentos de quiebre, transición o incertidumbre: reorganización interna y toma de decisiones con claridad.</p>
+        </div>
+        <div class="box">
+          <h3>Relaciones complejas</h3>
+          <p>Relaciones tóxicas, dependencia emocional, límites, autoestima y patrones repetitivos.</p>
+        </div>
+        <div class="box">
+          <h3>Ideación suicida</h3>
+          <p>Intervención ética y especializada. Plan de seguridad, acompañamiento clínico y derivación cuando se requiera.</p>
+        </div>
+        <div class="box">
+          <h3>Regulación emocional</h3>
+          <p>Herramientas para reconocer, nombrar y sostener emociones intensas sin perder el rumbo personal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENFOQUES -->
+  <section id="enfoques">
+    <div class="container">
+      <div class="section-title">
+        <h2>Enfoques psicoterapéuticos</h2>
+        <p>Selección e integración de enfoques según la historia y necesidades de cada persona.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="box">
+          <h3>Enfoques principales</h3>
+          <ul class="clean">
+            <li>Psicodinámico</li>
+            <li>Humanista–Existencial</li>
+            <li>Cognitivo-Conductual (TCC)</li>
+            <li>Terapia de Aceptación y Compromiso (ACT)</li>
+            <li>Logoterapia</li>
+            <li>Tanatología clínica</li>
+            <li>Neuropsicología aplicada</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Cómo se traduce en la práctica</h3>
+          <p>
+            Identificamos necesidades, objetivos y recursos disponibles. A partir de ello se define un plan de trabajo
+            que combina comprensión profunda, herramientas prácticas y seguimiento ético.
+          </p>
+          <ul class="clean">
+            <li>Metas claras y acordadas</li>
+            <li>Ritmo terapéutico respetuoso</li>
+            <li>Herramientas para el día a día</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURSOS -->
+  <section id="cursos">
+    <div class="container">
+      <div class="section-title">
+        <h2>Cursos y talleres</h2>
+        <p>Formación para público general, estudiantes y profesionales: bienestar emocional y temas especializados.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="box">
+          <h3>Bienestar emocional</h3>
+          <p>Autoconocimiento, regulación emocional, habilidades de afrontamiento y prevención.</p>
+        </div>
+        <div class="box">
+          <h3>Mindfulness</h3>
+          <p>Atención plena aplicada: respiración, presencia, manejo del estrés y prácticas guiadas.</p>
+        </div>
+        <div class="box">
+          <h3>Logoterapia</h3>
+          <p>Sentido de vida, valores, propósito, resiliencia y construcción de significado.</p>
+        </div>
+        <div class="box">
+          <h3>Sexualidad humana</h3>
+          <p>Psicoeducación, vínculo, comunicación y abordaje ético y respetuoso de la experiencia sexual.</p>
+        </div>
+        <div class="box">
+          <h3>Psicofisiología de la agresión</h3>
+          <p>Comprensión neuropsicológica y psicofisiológica, regulación y prevención de escalamiento.</p>
+        </div>
+        <div class="box">
+          <h3>Violencia y equidad</h3>
+          <p>Prevención, intervención educativa y promoción de entornos seguros.</p>
+        </div>
+      </div>
+
+      <div class="callout" style="margin-top:14px">
+        <h3>Modalidad</h3>
+        <p>Presencial y en línea · Adaptable a instituciones educativas, clínicas y comunidades.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCENCIA -->
+  <section id="docencia">
+    <div class="container">
+      <div class="section-title">
+        <h2>Docencia y asesoría académica</h2>
+        <p>Formación universitaria, diseño curricular y acompañamiento en investigación.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="box">
+          <h3>Docencia</h3>
+          <ul class="clean">
+            <li>Licenciatura, maestría y doctorado</li>
+            <li>Planeación y diseño de clases</li>
+            <li>Evaluación, rúbricas y retroalimentación</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Asesoría</h3>
+          <ul class="clean">
+            <li>Dirección y acompañamiento de tesis</li>
+            <li>Marco teórico, metodología e instrumentos</li>
+            <li>Escritura académica y APA 7</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto">
+    <div class="container">
+      <div class="section-title">
+        <h2>Contacto</h2>
+        <p>Escríbeme para agendar, solicitar información de cursos o contactar por temas académicos.</p>
+      </div>
+
+      <div class="split">
+        <div class="box">
+          <h3>Datos</h3>
+          <p style="color:var(--muted); margin-top:0">
+            Completa estos datos con tu información real:
+          </p>
+          <ul class="clean">
+            <li><b>Correo:</b> tu-correo@dominio.com</li>
+            <li><b>WhatsApp:</b> +52 XX XXXX XXXX</li>
+            <li><b>Redes:</b> Instagram / Facebook / LinkedIn</li>
+            <li><b>Ubicación:</b> (opcional)</li>
+          </ul>
+
+          <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap">
+            <a class="btn primary" href="https://wa.me/52XXXXXXXXXX?text=Hola%20Dra.%20Sandra%20Velasco,%20me%20gustaría%20solicitar%20información." target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn" href="mailto:tu-correo@dominio.com">Enviar correo</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <h3>Formulario (envío por correo)</h3>
+          <form class="form" onsubmit="return sendMail(event)">
+            <div>
+              <label for="name">Nombre</label>
+              <input id="name" name="name" placeholder="Tu nombre" required />
+            </div>
+            <div>
+              <label for="email">Correo</label>
+              <input id="email" name="email" type="email" placeholder="tu@email.com" required />
+            </div>
+            <div>
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" placeholder="Cuéntame brevemente qué necesitas: cita, información de cursos o asesoría académica." required></textarea>
+            </div>
+            <button class="btn primary" type="submit">Enviar</button>
+            <div class="notice">Este formulario abre tu app de correo con el mensaje listo (sin servidores).</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap">
+        <span>© <span id="year"></span> Dra. Sandra Velasco Cervantes</span>
+        <span>Psicoterapia · Tanatología · Docencia · Cursos</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp floating button -->
+  <a class="whatsapp" href="https://wa.me/52XXXXXXXXXX?text=Hola%20Dra.%20Sandra%20Velasco,%20me%20gustaría%20agendar%20una%20cita." target="_blank" rel="noopener">
+    WhatsApp
+  </a>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function sendMail(e){
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const msg = document.getElementById("message").value.trim();
+
+      // Cambia el correo destino aquí:
+      const to = "tu-correo@dominio.com";
+
+      const subject = encodeURIComponent("Contacto desde la web — " + name);
+      const body = encodeURIComponent(
+        "Nombre: " + name + "\n" +
+        "Correo: " + email + "\n\n" +
+        "Mensaje:\n" + msg + "\n"
+      );
+
+      window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+      return false;
+    }
+  </script>
+</body>
+</html>
